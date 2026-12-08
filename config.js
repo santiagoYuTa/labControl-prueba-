@@ -1,6 +1,6 @@
 /* Catálogos y configuración. */
 'use strict';
-const LOGO = 'assets/logo.png';
+const LOGO = 'logo.png';
 
 /* ================================================================
    >>> INSERTA AQUÍ LAS RUTAS DE TUS 5 AVATARES <<<
